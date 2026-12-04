@@ -1,0 +1,5 @@
+case_id,reporter_country,patient_age,patient_sex,product,dose,route,indication,event_verbatim,coded_event_term,severity,onset_after_use,onset_days,outcome,seriousness_as_supplied,concomitant,other_notes
+PV-101,India,34,Female,Velunex,not in source,not in source,not in source,Nausea,Nausea,not reported,3 hours,0.125,Recovered,Not serious,None reported,
+PV-102,India,61,Male,Velunex,not in source,not in source,not in source,Loss of consciousness,Loss of consciousness,not reported,2 days,2,Recovering,Emergency hospital admission,Unknown,
+PV-103,United Kingdom,27,Female,Velunex,not in source,not in source,not in source,Mild rash,Rash,mild,4 days,4,Recovered,Not serious,not documented,No rechallenge
+PV-104,India,not documented,Unknown,Velunex,not in source,not in source,not in source,Appendicitis,Appendicitis,not reported,3 weeks,21,Recovered,Hospitalisation,not documented,Medical history incomplete
