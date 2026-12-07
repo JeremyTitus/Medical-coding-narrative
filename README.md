@@ -40,7 +40,7 @@
 | `event` | Map to one coded term per concept, Title case. Strip severity adjectives from the term and store them separately | see mapping table below |
 | `onset_after_use` | Copy verbatim; also record in days so cases can be ordered | 3 hours (0.125 d), 2 d, 4 d, 3 weeks (21 d) |
 | `outcome` | Copy as reported | Recovered / Recovering |
-| `seriousness_note` | Copy verbatim. Not re-adjudicated in this task | as supplied |
+| `seriousness_note` | Copy verbatim. Not re-adjudicated in this  | as supplied |
 | `concomitant_information` | This column mixes concomitant answers with unrelated case notes; it is split into "concomitant" and "other notes" | see note below |
 
 ### Event term mapping (verbatim → coded term)
@@ -124,7 +124,7 @@ recovered. Medical history is incomplete.
    discontinuation has not been recorded, so none was written.
 5. **Seriousness was not re-adjudicated.** The source value is transcribed
    verbatim; seriousness criteria, severity grading, expectedness, and
-   causality assessment are outside the scope of this task.
+   causality assessment are outside the scope of this .
 6. **"Loss of consciousness" was not re-coded to Syncope** because the reporter
    did not state syncope. In a live system this would be raised as a query.
 
