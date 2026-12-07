@@ -1,4 +1,4 @@
-# Pharmacovigilance Task 2 — Medical Coding and Narrative Quality
+# Pharmacovigilance — Medical Coding and Narrative Quality
 
 **Track:** Pharmacovigilance
 **Level:** Beginner-friendly
